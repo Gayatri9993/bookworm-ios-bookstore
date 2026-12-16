@@ -1,0 +1,25 @@
+{
+  "name": "bookworm-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "REST API for the Bookworm online bookstore (Express 5 + PostgreSQL)",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "db:migrate": "node --env-file=.env scripts/migrate.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1",
+    "pino": "^10.4.0",
+    "zod": "^4.6.7"
+  }
+}
